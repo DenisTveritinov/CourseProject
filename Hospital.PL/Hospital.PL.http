@@ -1,0 +1,44 @@
+@Hospital.PL_HostAddress = http://localhost:5231
+
+### Public hospital info
+GET {{Hospital.PL_HostAddress}}/api/hospital-info
+Accept: application/json
+
+### Public services
+GET {{Hospital.PL_HostAddress}}/api/hospital-info/services
+Accept: application/json
+
+### Manager: create doctor
+POST {{Hospital.PL_HostAddress}}/api/doctors
+Content-Type: application/json
+X-User-Role: Manager
+
+{
+  "firstName": "Gregory",
+  "lastName": "House",
+  "specialization": "Diagnostics"
+}
+
+### Manager: create patient
+POST {{Hospital.PL_HostAddress}}/api/patients
+Content-Type: application/json
+X-User-Role: Manager
+
+{
+  "firstName": "Ivan",
+  "lastName": "Franko",
+  "phoneNumber": "+380501112233"
+}
+
+### Registered user: create appointment
+POST {{Hospital.PL_HostAddress}}/api/appointments
+Content-Type: application/json
+X-User-Role: Registered
+X-User-Id: 1
+
+{
+  "appointmentDate": "2026-07-01T10:00:00",
+  "notes": "First visit",
+  "doctorId": 1,
+  "patientId": 1
+}

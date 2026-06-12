@@ -1,0 +1,14 @@
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.DAL\bin\Debug\net8.0\Hospital.DAL.deps.json
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.DAL\bin\Debug\net8.0\Hospital.DAL.runtimeconfig.json
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.DAL\bin\Debug\net8.0\Hospital.DAL.dll
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.DAL\bin\Debug\net8.0\Hospital.DAL.pdb
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.DAL\obj\Debug\net8.0\Hospital.DAL.csproj.AssemblyReference.cache
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.DAL\obj\Debug\net8.0\Hospital.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.DAL\obj\Debug\net8.0\Hospital.DAL.AssemblyInfoInputs.cache
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.DAL\obj\Debug\net8.0\Hospital.DAL.AssemblyInfo.cs
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.DAL\obj\Debug\net8.0\Hospital.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.DAL\obj\Debug\net8.0\Hospital.DAL.dll
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.DAL\obj\Debug\net8.0\refint\Hospital.DAL.dll
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.DAL\obj\Debug\net8.0\Hospital.DAL.pdb
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.DAL\obj\Debug\net8.0\Hospital.DAL.genruntimeconfig.cache
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.DAL\obj\Debug\net8.0\ref\Hospital.DAL.dll

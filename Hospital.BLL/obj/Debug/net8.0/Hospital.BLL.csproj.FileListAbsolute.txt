@@ -1,0 +1,15 @@
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.BLL\bin\Debug\net8.0\Hospital.BLL.deps.json
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.BLL\bin\Debug\net8.0\Hospital.BLL.dll
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.BLL\bin\Debug\net8.0\Hospital.BLL.pdb
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.BLL\bin\Debug\net8.0\Hospital.DAL.dll
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.BLL\bin\Debug\net8.0\Hospital.DAL.pdb
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.BLL\obj\Debug\net8.0\Hospital.BLL.csproj.AssemblyReference.cache
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.BLL\obj\Debug\net8.0\Hospital.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.BLL\obj\Debug\net8.0\Hospital.BLL.AssemblyInfoInputs.cache
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.BLL\obj\Debug\net8.0\Hospital.BLL.AssemblyInfo.cs
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.BLL\obj\Debug\net8.0\Hospital.BLL.csproj.CoreCompileInputs.cache
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.BLL\obj\Debug\net8.0\Hospital.503CB737.Up2Date
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.BLL\obj\Debug\net8.0\Hospital.BLL.dll
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.BLL\obj\Debug\net8.0\refint\Hospital.BLL.dll
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.BLL\obj\Debug\net8.0\Hospital.BLL.pdb
+C:\Users\Denechka\Desktop\Новая папка (2)\CourseProject_Fixed_WithAuth\CourseProject_Fixed\Hospital.BLL\obj\Debug\net8.0\ref\Hospital.BLL.dll
